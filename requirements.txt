@@ -1,0 +1,4 @@
+PyQt5>=5.15
+playwright>=1.40
+aiohttp>=3.9
+aiofiles>=23.0
