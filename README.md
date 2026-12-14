@@ -1,5 +1,5 @@
-```markdown
 # Fapello Downloader
+```markdown
 
 A PyQt5 desktop application for downloading media from Fapello profiles, with a helper script to detect missing page numbers in already-downloaded archives.
 
