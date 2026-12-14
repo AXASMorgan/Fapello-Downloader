@@ -1,5 +1,4 @@
 # Fapello Downloader
-```markdown
 
 A PyQt5 desktop application for downloading media from Fapello profiles, with a helper script to detect missing page numbers in already-downloaded archives.
 
@@ -38,7 +37,7 @@ playwright install chromium
 
 ```bash
 git clone https://github.com/AXASMorgan/Fapello-Downloader.git
-cd fapello-downloader
+cd Fapello-Downloader
 
 python -m venv venv
 source venv/bin/activate          # Linux/macOS
@@ -189,6 +188,7 @@ playwright install chromium
 ```
 
 ### Linux: Qt fails to start / blank window
+
 The app forces the `xcb` platform on Linux. If you're on Wayland and this fails:
 
 ```bash
@@ -196,9 +196,11 @@ sudo apt install libxcb-xinerama0 libxcb-cursor0
 ```
 
 ### Downloads finish instantly but nothing is saved
+
 Check the log panel — a "GEÇERSİZ İÇERİK" (Invalid Content) line means the URL returned a non-image/video response. This usually indicates the profile slug or page number is wrong.
 
 ### `CheckExist.sh` reports pages as missing that clearly exist
+
 Verify the files follow the `<profile>_p<page>_...` naming convention. Files without a numeric page ID (e.g. `elizabeth-olsen_cover.jpg`) are ignored.
 
 ---
@@ -224,4 +226,3 @@ This software is provided as-is for personal use. Users are solely responsible f
 - Any other applicable regulations
 
 The authors do not host, distribute, or endorse any content that may be downloaded with this tool.
-```
